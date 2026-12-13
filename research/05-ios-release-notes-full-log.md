@@ -1,0 +1,735 @@
+# Appendix: CricHeroes iOS release notes, full log (Nov 2017 → Dec 2026)
+
+> Source: the App Store listing's version history (id 1222844050), from 15 archived copies of the App Store page (Wayback Machine, 2019–2026) plus the live page (Dec 2026). Each archived copy shows the latest 25 versions; merged and de-duplicated here.
+> **222 versions recovered.** Gaps where no archived copy was available: before Nov 2017, Dec 2021 → Jun 2022 (v8.0–8.2) and Jan → May 2024 (v10.0–10.2).
+> Notes are copied as Apple shows them (written by CricHeroes). Versions whose notes repeat the previous version are marked *(same notes as previous)*.
+
+
+## 2017
+
+- **1.6.1** (2017-11-06)
+  - Fixed some minor bugs.
+- **1.6.2** (2017-12-16)
+  - Bug fixes and improvements.
+
+## 2018
+
+- **2.0** (2018-01-05)
+  - Finally CricHeroes 2.0 is available for iOS users. It is the biggest CricHeroes update since the beginning.
+  - Enjoy Cricket like never before with
+  - Cricket Feeds
+  - Cricket Videos
+  - Cricket Tips
+  - Cricket News
+  - Cricket Quiz
+  - Cricket Poll
+  - Update the CricHeroes App today and let us know what you think!
+- **2.1** (2018-01-12)
+  - Bug fixes and improvements.
+  - iOS 11 support.
+- **2.1.1** (2018-01-12)
+  - Bug fixes and improvements.
+- **2.1.2** (2018-01-18)
+  - Player's Mini Profile.
+  - Bug fixes and improvements.
+- **2.1.3** (2018-02-06)
+  - Know the completeness rate of your profile on CricHeroes through a Profile Completeness Indicator.
+  - May be later and Player’s mini-profile enhancements.
+  - Improved UI of News-Detail.
+  - Bifurcation of District and State Cricket Associations.
+  - Bug fixes and improvements.
+- **2.2** (2018-03-28)
+  - 1. Add A Tournament - Now register a tournament from the app itself. Check this new option in Side Menu.
+  - 2. Match Scorecard - We have improved Match Scorecard viewing experience manifolds for iOS users and hope you would like it.
+  - 3. Team Leaderboard - Find out the top batsmen, bowlers and fielders of your team with this cool new feature. Just go to your Team Profile.
+  - 4. Fielding Leaderboard - We are sorry, we ignored fielding a lot but not anymore. Every leaderboard now has "Fielders" section as well.
+- **2.2.1** (2018-03-29)
+  - Bug fixes and improvements.
+- **2.2.2** (2018-03-31)
+  - Bug fixes and improvements in Match.
+- **3.0** (2018-06-03)
+  - Finally, the wait is over. CricHeroes Pro membership is available to all iOS users now. Access unlimited CricInsights and become a better cricketer on field and off the field!
+- **3.0.1** (2018-06-12)
+  - Player Insights -> Compare  :  Compare yourself with any other cricketer on CricHeroes to find out who is better and where you need to improve? Feature now available to all CricHeroes Pro Members.
+  - Tournament Winner & Runner-up Feed  :  Winners and Runners-up (team) of your tournaments will be published in Feed automatically after the Final match.
+- **3.0.2** (2018-06-21)
+  - Better insights with CricHeroes Pro.
+  - 15-Days free trial for CricHeroes Pro.
+  - Improved navigation.
+  - Minor fixes and improvements.
+- **3.1** (2018-07-26)
+  - Tournament Insights : Not just players, teams or matches but analyse full tournaments like a professional cricketer and create winning strategies for every match.
+  - Wagon Wheel : Analyse strengths and weaknesses of a player before your match with the help of Wagon Wheel.
+  - Most Valuable Player (MVP) : MVP from CricHeroes is the most sophisticated way to recognise true HEROES of the match and tournament. Look for MVP section in Match Scorecard and Tournament Leaderboard.
+- **3.1.1** (2018-08-02)
+  - Bug fixes and improvements.
+- **3.2** (2018-08-23)
+  - Enhanced user interface of Player, Team and Tournament Profiles
+  - Improved Global Search
+  - Notification Preferences
+- **3.3** (2018-09-26)
+  - Upcoming and Live Match Insights : CricHeroes Pro users can analyse their upcoming and live matches and make a winning strategy. If you are not a PRO yet, you are missing out a great deal.
+  - Register A Tournament : Finally iOS users will be able to register and setup the entire tournament from this version. Next step for us is to develop scoring module, fingers crossed! :)
+- **3.3.1** (2018-09-28)
+  - Upcoming and Live Match Insights : CricHeroes Pro users can analyse their upcoming and live matches and make a winning strategy. If you are not a PRO yet, you are missing out a great deal.
+  - Register A Tournament : Finally iOS users will be able to register and setup the entire tournament from this version. Next step for us is to develop scoring module, fingers crossed! :)
+  - Bug fixes and improvements.
+- **3.3.2** (2018-11-01)
+  - Redesigned Scorecard For Better Viewing Experience
+  - Faster and better sharing
+  - Quick sign up with TrueCaller integration
+  - Small tweaks to improve overall app experience
+- **3.3.3** (2018-11-21)
+  - Improved UX for Cricket Associations.
+  - Improved overall performance of the app.
+
+## 2019
+
+- **3.3.4** (2019-01-17)
+  - Improved Team Insights - Now compare your team with opposition team to understand strengths and weaknesses of each other.
+  - The app is compatible with iOS 12 now.
+  - UI Improvements and Bug fixes.
+- **4.0** (2019-02-13)
+  - Finally! Scoring is available for iPhones. Now score your individual and tournament cricket matches on iPhone with our world-class scoring module. Show the world what you have got as a cricketer.
+- **4.0.1** (2019-02-14): *(same notes as previous)*
+- **4.1** (2019-03-20)
+  - CricHeroes Pro (Monthly) : Want to try CricHeroes Pro before buying it for the entire year? Try its Monthly Subscription. Satisfaction guaranteed!
+  - Quick Insights : Get tips for winning your next match before your match starts. Become a CricHeroes Pro to know even more!
+  - Improved Scoring : We have added some missing elements of the scoring module to make it complete. Score matches like a pro now!
+  - Upcoming Tournaments : Find upcoming tournaments in your region with this nifty feature. Go to "Tournaments" to know more.
+  - Overs : Scorecards are even better with Overs section in Commentary. Review the entire match at once like a boss!
+  - iPad Compatible : We have made the app iPad compatible for the lovers of big screen!
+- **4.1.1** (2019-03-30)
+  - No need to contact CricHeroes to find out how many runs you need to score to qualify for next round. Do it on your own now with our Smart NRR Calculator. Look for it in the points table section in tournament.
+  - CricHeroes Pro (Monthly) : Want to try CricHeroes Pro before buying it for the entire year? Try its Monthly Subscription. Satisfaction guaranteed!
+  - Quick Insights : Get tips for winning your next match before your match starts. Become a CricHeroes Pro to know even more!
+  - Improved Scoring : We have added some missing elements of the scoring module to make it complete. Score matches like a pro now!
+  - Upcoming Tournaments : Find upcoming tournaments in your region with this nifty feature. Go to "Tournaments" to know more.
+  - Overs : Scorecards are even better with Overs section in Commentary. Review the entire match at once like a boss!
+  - iPad Compatible : We have made the app iPad compatible for the lovers of big screen!
+  - Bug fixes and UI/UX improvements.
+- **4.2** (2019-05-03)
+  - QR Code : Now every player and team on CricHeroes have their unique QR Code. Scan them and get added quickly to the tournament or team.
+  - New Player Profile : We have redesigned the player profile to make it more exciting and meaningful. Give it a try.
+  - Find Friends : What is life without Cricket and Friends? Find your friends who are already on CricHeroes and follow them to remain updated.
+  - Invite Teams with PIN : Organisers can invite teams to their tournaments with a unique PIN. Just share the PIN with all captains and ask them to register their teams directly on CricHeroes.
+  - Ecosystem Redesign : Now rate and review your favourite Cricket Ground, Shop or Academies. Check out the exciting redesign of CricHeroes Ecosystem.
+- **4.2.1** (2019-05-07)
+  - QR Code: Now every player and team on CricHeroes have their unique QR Code. Scan them and get added quickly to the tournament or team.
+  - New Player Profile: We have redesigned the player profile to make it more exciting and meaningful. Give it a try.
+  - Find Friends: What is life without Cricket and Friends? Find your friends who are already on CricHeroes and follow them to remain updated.
+  - Invite Teams with PIN: Organisers can invite teams to their tournaments with a unique PIN. Just share the PIN with all captains and ask them to register their teams directly on CricHeroes.
+  - Ecosystem Redesign: Now rate and review your favourite Cricket Ground, Shop or Academies. Check out the exciting redesign of CricHeroes Ecosystem.
+  - Bug fixes and improvements.
+- **4.2.2** (2019-05-24)
+  - UI/UX improvements and bug fixes.
+- **4.2.3** (2019-05-29): *(same notes as previous)*
+- **4.3** (2019-06-26)
+  - Added captaincy records in cricket profile.
+  - Facility to record dropped catch while scoring. Wagon Wheel should be enabled.
+  - Unlock great offers by becoming heroes of the match.
+  - Enhanced match scorecard is with innings / spell insights. Just tap on batsman’s or bowler’s name in full scorecard to analyse like a pro.
+  - Register your Cricket Academy, Ground and Shop directly from the app.
+  - Register yourself as an Umpire, Scorer or Commentator from the app.
+  - Filter your Cricket Stats Year-Wise now.
+  - Give walkover, abandon the match from Upcoming Match settings.
+  - Logout from all devices (Under user profile).
+- **5.0** (2019-07-30)
+  - Launching CricHeroes Market : CricHeroes Market is the ultimate place to trade your products, services, or skills with millions of cricket enthusiasts in India and abroad. Whether you are a cricketer or tournament organiser, cricket shop or ground owner, coach or academy owner, scorer or commentator, umpire or bat manufacturer, there is something for everyone here. It is a place where Cricket meets Business.
+- **5.1** (2019-08-15)
+  - Global Search : We have redesigned the global search for faster and better search experience.
+  - Quick Search : Quick search feature at relevant places to quickly find teams and players.
+  - Viewers’ Insights : Know more about the next batsman, bowler during the live match via informative insights.
+  - View All Matches : View your scores in all matches at once in player insights > current form.
+  - And a lot of minor improvements, bug fixes.
+
+## 2020
+
+- **5.5** (2020-01-04)
+  - 1. Innings of 2019: A perfect way to bid adieu to 2019. Relive your highs and lows of 2019 as a cricketer and share with friends.
+  - 2. Quick Insights: Introducing Quick Insights for live matches. Enjoy viewing matches like a pro.
+  - 3. Fielders all the way: Mow scorer can add runs saved, runs missed, brilliant catch, dropped catch to recognise good (and not so good) fielders!
+  - 4. Virtual Toss: Don’t have a coin handy for the toss? Well, try our 100% authentic virtual toss!
+- **5.5.1** (2020-01-08)
+  - Innings of 2019: A perfect way to bid adieu to 2019. Relive your highs and lows of 2019 as a cricketer and share with friends.
+  - Quick Insights: Introducing Quick Insights for live matches. Enjoy viewing matches like a pro.
+  - Fielders all the way: Now scorer can add runs saved, runs missed, brilliant catch, dropped catch to recognise good (and not so good) fielders!
+  - Virtual Toss: Don’t have a coin handy for the toss? Well, try our 100% authentic virtual toss!
+  - Bug fixes and improvements.
+- **5.5.2** (2020-01-30)
+  - Ball to ball Innings : View batsman’s and bowler’s innings ball to ball. Just tap on his/her name in Full Scorecard.
+  - Transfer Scoring : Why we didn’t do this before? Transfer scoring of a match to another scorer instantly from settings.
+  - Bowling Side : Scorer can also choose a bowling side for bowlers before and during the over.
+  - Emerging Cricket : News and insight from the Associates and beyond; cricket’s new world. Now integrated with CricHeroes.
+  - App optimisation and improved its performance.
+- **5.5.3** (2020-01-31): *(same notes as previous)*
+- **5.5.4** (2020-02-21)
+  - CricHeroes Pro T-shirt: Now get a personalised cricket t-shirt with your name and number at the back with yearly CricHeroes Pro membership.
+  - Gift A Pro Membership: Do you have a cricket-crazy friend, who is still not a Pro? Well, now is the time to gift a Pro membership!
+  - Market Stories: Post your ad in CricHeroes Market in a story form to increase engagement and sales.
+  - Manage Bonus Points: If your tournament has a bonus points system, you can manage it yourself now after every match.
+- **5.5.5** (2020-02-24)
+  - CricHeroes Pro T-shirt: Now get a personalised cricket t-shirt with your name and number at the back with yearly CricHeroes Pro membership.
+  - Gift A Pro Membership: Do you have a cricket-crazy friend, who is still not a Pro? Well, now is the time to gift a Pro membership!
+  - Market Stories: Post your ad in CricHeroes Market in a story form to increase engagement and sales.
+  - Manage Bonus Points: If your tournament has a bonus points system, you can manage it yourself now after every match.
+  - Bug fixes and performance improvements.
+- **6.0** (2020-04-14)
+  - Post Match Edit Scorecard : Scorers can edit completed matches scorecards (tournament) to rectify mistakes.
+  - Fielding Insights : Know impact of those dropped and brilliant catches from Fielding Insights.
+  - Rate Officials : Rate and review officials of your match directly from the scorecard.
+  - Daily Top Performers : Find and recognize daily top performers of your region from this brand new leaderboard.
+- **6.1** (2020-05-19)
+  - Ground Insights: Learn about the ground before your match or a tournament. Prepare to win.
+  - Quick Options: Added a few quick options on the scoring screen for the improved scoring experience.
+  - Better Search: Search everything on CricHeroes more efficiently now including Ecosystem.
+  - Start a Match: Starting an individual match is easier now with OTP verification. No need to become an admin of the team.
+  - Bowling Quota: Define bowler quota before starting a match.
+  - Add Player via link: Add players easily with a special link to your team.
+  - Live Streaming for All: Now live stream your match directly from your iPhone.
+- **6.2** (2020-06-08)
+  - CricInsights 2.0: Lo and behold, CricInsights 2.0 is here with a lot more actionable insights for you! Who are the best bowling options against a batsman? Did captain take the right calls during the match? These and a lot more. Become a CricHeroes Pro today!
+  - Tournament Awards: Organisers can add more awards at the end of the tournament and assign them to players.
+  - Share Screens Redesigns: Sharing from the app is more pleasant now with refreshing new designs.
+  - Better Search: Search everything on CricHeroes more efficiently now including Ecosystem.
+- **6.3** (2020-07-11)
+  - Stories : Introducing stories! Well, everyone has it so why not us? And possibly these are some of the best stories of your life!
+  - Chat : Now chat inside the CricHeroes App with Market sellers and for Looking posts to protect your privacy.
+  - New OUT screen : Nobody likes to get out but at least we made it beautiful! Check it out in your next match.
+  - UI / UX Improvements : Brand new navigation bar, top bar and tons of other changes for your viewing pleasure!
+- **6.4** (2020-08-12)
+  - DLS Method : Finally, it’s here! Apply built-in DLS method to your rain-affected matches. Don’t let rains spoil the fun.
+  - Tournament QR Code : Organizers can share tournament QR Code with their players or print it on a big banner to display on ground.
+  - Nearby Matches : Explore matches around you on a map. Look for that nifty map button on My Cricket > Matches.
+  - Chat improvements : Now share your current location, copy messages on a long press in CricHeroes Chat.
+- **6.5** (2020-09-10)
+  - Reactions and Comments : Finally, some action! Now you will be able to React and Comment on your favorite posts on Feed. Appreciate your friends with reactions like Well played and Respect.
+  - Pro Landing Page : We have an exclusive area for CricHeroes Pro members. Access all CricInsights, Partner Benefits and Additional Offers from one place.
+  - More Stories : We have added a few more stories for you to enjoy and share. We can’t wait to see you exploring them.
+- **6.5.1** (2020-09-12): *(same notes as previous)*
+- **6.5.2** (2020-11-04)
+  - iOS 14 compatibility.
+  - UI/UX improvements and bug fixes.
+- **6.5.3** (2020-11-21)
+  - iPhone 12 compatibility.
+- **6.6** (2020-12-09)
+  - CricHeroes Pro Infinity: Introducing CricHeroes PRO Infinity! For the die-hard cricketers, we have a new plan to give you infinite super power and some goodies too. Game on!
+  - Live Stream 2.0: Get video of every ball attached to match commentary with Live Stream 2.0 and that too almost in real time!
+
+## 2021
+
+- **6.7** (2021-01-27)
+  - Live Streaming: Check out Live Streaming matches on the Feed.
+  - Add Players: Made it easier to add players in Teams and Tournaments.
+  - Notifications: Get a notification when someone replies your comment on Feed.
+  - CricInsights Education videos: Learn your strengths and weaknesses better with CricInsights Education videos.
+- **6.7.1** (2021-01-29): *(same notes as previous)*
+- **6.8** (2021-02-26)
+  - Certified Umpire Badges: For umpires who participated and cleared the CricHeroes Umpiring Course.
+  - Public Stats: Want to show just your leather ball stats on your cricket profile to everyone? CricHeroes Pro members will be able save filtered stats.
+  - Better Profile Pic: Go ahead and edit your profile pic today. Find beautiful square and circular profile pics everywhere in the app.
+  - Daily Top Performer Card: Tap on Daily Top Performer on Feed to see the performance details of the player in an awesome sharable card.
+- **6.8.1** (2021-02-27): *(same notes as previous)*
+- **6.9** (2021-03-24)
+  - Featured Tournaments: Enjoy select tournaments from Featured Tournaments on Feed.
+  - Power Play: Now the scorer can add multiple Power Plays in a match. Before the match or during the match.
+  - Live Streaming: Share video of every ball for your live streamed matches.
+  - Team Filters: Improved Team Stats filters. More power to you.
+- **7.0** (2021-04-22)
+  - Match Insights: Analysing every batsman and bowler of the opponent team is way cooler now. Don’t forget to checkout Insights of your upcoming match.
+  - Explore: Introducing brand new Explore in CricHeroes. Your last week’s performance, upcoming tournaments, latest quiz, poll and much more at your fingertips.
+  - Extended Commentary: Well, we continue to make our commentary, the most vital part of a scorecard, world-class. You are going to love it!
+  - Partnership Analysis: Analyse your partnerships with a couple of new CricInsights in My Performance.
+- **7.1** (2021-05-04)
+  - Start A Match: Starting a match is a more delightful experience now.
+  - Wide Ball / No Ball: Playing a match (or tournament) having special rules for Wide and No Ball? Well, the scorer can manage them now from Match Settings.
+- **7.2** (2021-05-23)
+  - News Feed videos and Live Matches watch issue fix.
+- **7.3** (2021-06-04)
+  - Live Match Edit: Select tournaments can allow scorers to fix scoring mistakes during a Live Match.
+  - Add Players in Team: Adding players in the team is quicker and better. What are you waiting for? Create your team today!
+  - Match Status: Set proper status of the match like “Drinks”, “Strategic Timeout”, when you leave scoring mid-way.
+  - Vaccination Stickers: Are you vaccinated? Well, flaunt it on your CricHeroes Profile Pic with our brand new stickers. Edit your profile pic now.
+- **7.4** (2021-06-27)
+  - Auto Ball by Ball Video : With our Live Stream, you will get an option to record separate video of every ball automatically. Ask the scorer to enable the "Auto" mode.
+  - Buy Live Stream in Advance : Ever wanted to purchase Live Stream in advance so that you don’t have to worry about it on the Match Day? Well, you can do that now.
+  - Wide Ball / No Ball : Playing a match (or tournament) having special rules for Wide and No Ball? Well, the scorer can manage them now from Match Settings.
+  - Scoring Improvements : Small but effective improvements in scoring to make scoring a match even more delightful.
+- **7.4.1** (2021-06-30): *(same notes as previous)*
+- **7.5** (2021-07-26)
+  - Score Super Over: Sorry, it took us so long but finally it’s here. Score your Super Over(s) and make those tied matches even more exciting!
+  - Innings Insights (Pro): Who scored where and how in your match? Now more ways to analyse good innings of batsman and bowlers. Just tap on player’s name in full scorecard.
+  - Stories And Recognition: Same as Daily Top Performers now celebrate Centurions, Fifers and Fifty-scorers of your region every day.
+  - Minutes on Pitch: How many minutes you stayed on the pitch for your innings? Now you would know from the Match Scorecard.
+- **7.6** (2021-08-27)
+  - THE HUNDRED: Are you excited about this new fast-paced format of Cricket invented by the ECB? Well, try it in your match.
+  - Challenge Teams: Looking to play your first match after lockdown? Find the best teams around you and challenge them for a match.
+  - Brand Store: Open your dedicated Brand Store on CricHeroes Market and generate more sales.
+- **7.6.1** (2021-09-16)
+  - Live stream improvements and bug fixes.
+- **7.7** (2021-09-21)
+  - CH Leaderboard: Finally, launching father of all leaderboards - CH Leaderboard! Check your rank in batting, bowling and fielding for your City, State and Country. Don’t forget to share it with your friends.
+  - Top Performers: Also CricHeroes now recognizes not just Daily but also Weekly and Monthly Top Performers from across the world in this leaderboard. Keep checking this leaderboard as well!
+- **7.8** (2021-10-21)
+  - Pair Cricket Scoring: A very popular format across the world generally played in Box Cricket settings. Now score your Pair Cricket matches and tournaments free on CricHeroes.
+  - Verified Teams: Get a verified tag for your team automatically if it has more than 11 verified players with profile pics. Check your team today!
+  - Shortcuts: Access key features of CricHeroes right from the Feed. And if you are a CricHeroes Pro, select your own shortcuts!
+  - Redesigned Notification and Cards: Now check only match related notifications via newly designed notifications screen and enjoy fresh designs of player awards.
+- **7.8.1** (2021-10-23): *(same notes as previous)*
+- **7.8.2** (2021-10-25): *(same notes as previous)*
+- **7.8.3** (2021-11-11)
+  - Bug fixes and improvements.
+- **7.8.4** (2021-12-10): *(same notes as previous)*
+- **7.8.5** (2021-12-10): *(same notes as previous)*
+- **7.8.6** (2021-12-22): *(same notes as previous)*
+
+## 2022
+
+- **7.8.7** (2022-01-07): *(same notes as previous)*
+- **8.3** (2022-06-08)
+  - CricPay: Now manage your team expenses like ground booking fees, tournament fees, lunch, etc effortlessly via CricPay. Just go to My Teams > open your team and look for the CricPay icon.
+  - Batter Tags: Steady, Classicist, Accumulator, Hard Hitter or Destroyer. What kind of a batter you are? Now you will know with this exciting new tag on your profile.
+  - Direct Message (DM): Connect with fellow players within CricHeroes only via DM. Don’t worry we have taken care of the spam! Look for the message icon on Player Profile and Home Screen.
+- **8.3.1** (2022-06-09): *(same notes as previous)*
+- **8.4** (2022-06-28)
+  - Add Teams Faster: Adding teams in a tournament is way faster now saving a lot of time for the organisers.
+  - Leaderboard and Points Table: Don’t forget to check out the upgraded Leaderboard and Points Table of your tournament.
+- **8.4.1** (2022-07-01): *(same notes as previous)*
+- **8.4.2** (2022-07-19)
+  - Users can delete their accounts from the app.
+  - UX Improvements and bug fixes.
+- **8.4.3** (2022-07-22)
+  - UX Improvements and bug fixes.
+- **8.4.4** (2022-08-03)
+  - Live Streaming on Facebook : Finally, you can Live Stream your matches to your own Facebook Account and Pages. Show your friends and followers your next big game live!
+  - Search : Improved the overall search experience for matches, tournaments and teams.
+- **8.5** (2022-08-11)
+  - Shots: Introducing CricHeroes Shots, curated moments of live streamed matches on CricHeroes! Like these cool short videos of Cricket and share them with friends.
+  - Navigation: Don’t forget to check out the restructured bottom navigation. The brand new Watch section has Shots and Live Streams. Some of your favorite features are under More now.
+- **8.6** (2022-09-17)
+  - Start A Match Approval: Now get your start a match request approved via the app. No need to rely on OTP.
+  - Advanced Scoring: Select shot type along with Wagon Wheel while scoring. Not mandatory but absolutely fun!
+  - Add Players in bulk: Do you have a list of players ready before the match? Use this option to add them all at once.
+  - Score Ticker: Do you want to live to stream your matches with your own DSLR or a professional camera? Well, now purchase the Score Ticker for the same directly from the app.
+  - iOS 16 and iPhone 14 Pro support
+- **8.6.1** (2022-09-21)
+  - Start A Match Approval: Now get your start a match request approved via the app. No need to rely on OTP.
+  - Advanced Scoring: Select shot type along with Wagon Wheel while scoring. Not mandatory but absolutely fun!
+  - Add Players in bulk: Do you have a list of players ready before the match? Use this option to add them all at once.
+  - Score Ticker: Do you want to live to stream your matches with your own DSLR or a professional camera? Well, now purchase the Score Ticker for the same directly from the app.
+  - iOS 16 and iPhone 14 Pro support
+  - Bug fixes
+- **8.6.2** (2022-09-22)
+  - Start A Match Approval: Now get your start a match request approved via the app. No need to rely on OTP.
+  - Advanced Scoring: Select shot type along with Wagon Wheel while scoring. Not mandatory but absolutely fun!
+  - Add Players in bulk: Do you have a list of players ready before the match? Use this option to add them all at once.
+  - Score Ticker: Do you want to live to stream your matches with your own DSLR or a professional camera? Well, now purchase the Score Ticker for the same directly from the app.
+  - iOS 16 and iPhone 14 Pro support
+  - Scoring Bug fix.
+- **8.7** (2022-10-07)
+  - Scorecard + Live Stream: Why should Live Stream and Full Scorecard be different when they can be one!
+  - Tag Friends in the Comments: Easily add comments and tag your friends in the revamped comments module.
+- **8.7.1** (2022-10-12)
+  - Scorecard + Live Stream: Why should Live Stream and Full Scorecard be different when they can be one?
+  - Tag Friends in the Comments: Easily add comments and tag your friends in the revamped comments module.
+  - Bug fixes
+- **8.7.2** (2022-10-20)
+  - Match Highlights: Get highlights of your live streamed match automatically on the scorecard. Players will be notified once the highlights are ready.
+  - ICC New Playing Conditions: The new batter will be on strike by default in case of a catch out. Mankaded is now simply Run Out.
+- **8.7.3** (2022-11-15)
+  - Team Profile: Your team profile just got better. Check out team awards and enhanced leaderboard.
+  - Match Highlights: Get highlights of your live-streamed match automatically on the scorecard. Players will be notified once the highlights are ready.
+- **8.8** (2022-12-10)
+  - Box Cricket: Scoring Box Cricket matches just got faster. No Wagon Wheel, no bowling side. Just pure fun!
+  - CricPay: Now add your UPI ID in CricPay and ask your teammates to pay directly via UPI. CricPay lets you manage your cricket-related expenses directly on the CricHeroes App. Try it now from More > CricPay.
+  - 50-ball 60-ball 70-ball!
+  - Want a shorter format than The Hundred? Well, now change the number of balls you want to play in the same format as The Hundred!
+- **8.8.1** (2022-12-22)
+  - Bug fixes and improvements
+
+## 2023
+
+- **8.9** (2023-01-06)
+  - Negative Runs in Box Cricket: Scorers have the facility to add negative runs in a Box Cricket match.
+  - Highlights: Accessing your own Highlights is easier now. Also, watch curated Highlights of select players on CricHeroes.
+  - Shots Analysis: Analysing match scorecards is even more fun with Shots Analysis.
+- **8.9.1** (2023-01-11): *(same notes as previous)*
+- **9.0** (2023-02-13)
+  - CricHeroes Awards 2022: Did you watch the CricHeroes Awards 2022 hosted by Jatin Sapru? If not, check the award show and winners today from the side menu.
+  - Match Schedule: Now download the entire tournament schedule as one image and share it with all the captains on WhatsApp.
+  - Head to Head: Find head-to-head stats before your match starts in Quick Insights.
+  - Login via WhatsApp: Tired of waiting for the OTP to log in? Well, try WhatsApp login powered by OTPLess.
+- **9.0.1** (2023-02-19)
+  - CricHeroes Awards 2022: Did you watch the CricHeroes Awards 2022 hosted by Jatin Sapru? If not, check the award show and winners today from the side menu.
+  - Match Schedule: Now download the entire tournament schedule as one image and share it with all the captains on WhatsApp.
+  - Head to Head: Find head-to-head stats before your match starts in Quick Insights.
+  - Login via WhatsApp: Tired of waiting for the OTP to log in? Well, try WhatsApp login powered by OTPLess.
+  - Bug fixes
+- **9.0.2** (2023-03-02)
+  - Easy and fast login.
+  - Bug fixes.
+- **9.1** (2023-03-18)
+  - Super Sponsor: Add your tournament sponsors yourself and give them fantastic visibility on your tournament page and match scorecards.
+  - New Filters: The brand new filter design in the entire app makes exploring your stats, matches, and tournaments even more delightful!
+- **9.1.1** (2023-03-20): *(same notes as previous)*
+- **9.1.2** (2023-03-21)
+  - Super Sponsor: Add your tournament sponsors yourself and give them fantastic visibility on your tournament page and match scorecards.
+  - New Filters: The brand new filter design in the entire app makes exploring your stats, matches, and tournaments even more delightful!
+  - Bug fixes.
+- **9.1.3** (2023-04-23)
+  - Highlights Notification: Are you live streaming your matches? Never miss your match and innings Highlight with this app update.
+  - Auto-Schedule: Do you know you can create a schedule of your entire tournament automatically? Yes! And we made it even better this time.
+- **9.1.4** (2023-04-27): *(same notes as previous)*
+- **9.2** (2023-06-01)
+  - Book A Ground: Looking for a ground to book for your match or tournament? Well, do that directly from the CricHeroes App. Launching in select cities and coming soon to your city!
+  - Player Insights Upgrade: Are you a CricHeroes Pro? Don’t forget to check out upgraded Batting and Bowling Insights to improve your game.
+  - Team QR Code: Add players faster to your team with a unique Team QR code. Just ask players to scan it to add themselves to the team.
+  - Leaderboard Stories: Get notified with automatic stories when you or your team appear in CH Leaderboard or Table Toppers respectively.
+  - Improved Ground Profile: Have you registered your ground on CricHeroes already? Well, make sure to update the details to get more bookings!
+- **9.2.1** (2023-06-07): *(same notes as previous)*
+- **9.3** (2023-06-27)
+  - Add Player: Adding player via mobile number is easier and more intuitive now.
+  - Live Stream Themes: Now choose different score ticker theme for your every match before streaming it live via mobile phone!
+  - DM in Ecosystem: Get in touch with our cricketing community in a safe and secure way via DM.
+  - Leave Scoring: If you are leaving scoring of a live match for a reason, this new design will guide you better.
+  - Ground Booking Upgrades: Managing online and offline bookings is easier than ever for the ground owners (in select cities).
+- **9.3.1** (2023-06-30)
+  - Add Player: Adding a player via mobile number is easier and more intuitive now.
+  - Live Stream Themes: Now choose a different score ticker theme for your every match before streaming it live via mobile phone!
+  - DM in Ecosystem: Get in touch with our cricketing community in a safe and secure way via DM.
+  - Leave Scoring: If you are leaving scoring of a live match for a reason, this new design will guide you better.
+  - Ground Booking Upgrades: Managing online and offline bookings is easier than ever for ground owners (in select cities).
+- **9.3.2** (2023-07-03)
+  - Add Player: Adding a player via mobile number is easier and more intuitive now.
+  - Live Stream Themes: Now choose a different score ticker theme for your every match before streaming it live via mobile phone!
+  - DM in Ecosystem: Get in touch with our cricketing community in a safe and secure way via DM.
+  - Leave Scoring: If you are leaving scoring of a live match for a reason, this new design will guide you better.
+  - Ground Booking Upgrades: Managing online and offline bookings is easier than ever for ground owners (in select cities).
+  - Match Streaming via Facebook improvements.
+- **9.4** (2023-07-20)
+  - Bowler Tags: Underdog, Wildcard, Economist, or Spearhead. Which bowler are you? Check out now on your profile and flaunt it like a star!
+  - Post-Match Insights: Analyse your wins and losses like a pro with updated post-match insights and become better with every game.
+  - Resume Streaming: Resuming live streaming of a match is as easy as resuming live scoring.
+- **9.5** (2023-08-03)
+  - Introducing the All-New Badge Leaderboard!
+  - Unlock career-level badges and see where you rank in your city, state, or country. Show off your achievements to the world!
+  - Badge Stories - Celebrate Your Success Daily!
+  - We now feature daily stories, highlighting users who have unlocked career-level badges. Be inspired and motivated by their journeys!
+  - My Cricket - Discover Exciting All Matches and Tournaments
+  - Explore a world of cricket beyond your team! Check out all matches and tournaments happening in your location and join the action.
+  - Update now and experience the enhanced app with these exciting new features!
+- **9.5.1** (2023-08-05): *(same notes as previous)*
+- **9.6** (2023-09-14)
+  - Hey there, cricketers! It’s time for a smashing update in CricHeroes for iPhone, version 9.6.
+  - New Onboarding: For our newbies, we’ve spruced up the onboarding process! It’s like the grand entrance to a cricket stadium – you won’t want to miss it!
+  - Live Activity: Drumroll, please! Now you can follow the live scores of your favorite matches on your notification screen and dynamic island.
+  - 50% Discount: Haven’t dipped your toes into the live-streaming world yet? We’re offering your first match at a whopping 50% discount. It’s almost as good as getting a free hit!
+  - Publish Slots: Ground owners, we’re turning your empty slots into gripping stories on CricHeroes (in select cities). It’s like giving your cricket ground a makeover and inviting more players to the party.
+  - So, grab this update and hit the cricket field. All the best for your next match
+- **9.6.1** (2023-09-16)
+  - Hey there, cricketers! It’s time for a smashing update in CricHeroes for iPhone, version 9.6.1
+  - New Onboarding: For our newbies, we’ve spruced up the onboarding process! It’s like the grand entrance to a cricket stadium – you won’t want to miss it!
+  - Live Activity: Drumroll, please! Now you can follow the live scores of your favorite matches on your notification screen and dynamic island.
+  - 50% Discount: Haven’t dipped your toes into the live-streaming world yet? We’re offering your first match at a whopping 50% discount. It’s almost as good as getting a free hit!
+  - Publish Slots: Ground owners, we’re turning your empty slots into gripping stories on CricHeroes (in select cities). It’s like giving your cricket ground a makeover and inviting more players to the party.
+  - So, grab this update and hit the cricket field. All the best for your next match
+- **9.6.2** (2023-09-20)
+  - Hey there, cricketers! It’s time for a smashing update in CricHeroes for iPhone, version 9.6.1
+  - New Onboarding: For our newbies, we’ve spruced up the onboarding process! It’s like the grand entrance to a cricket stadium – you won’t want to miss it!
+  - Live Activity: Drumroll, please! Now you can follow the live scores of your favorite matches on your notification screen and dynamic island.
+  - 50% Discount: Haven’t dipped your toes into the live-streaming world yet? We’re offering your first match at a whopping 50% discount. It’s almost as good as getting a free hit!
+  - Publish Slots: Ground owners, we’re turning your empty slots into gripping stories on CricHeroes (in select cities). It’s like giving your cricket ground a makeover and inviting more players to the party.
+  - Crash fixes
+  - So, grab this update and hit the cricket field. All the best for your next match
+- **9.7** (2023-10-05)
+  - The All New Badges: We know how much the badges mean to you as a cricketer. We have completely revamped the badge experience for you and have also added the missing ones!
+- **9.7.1** (2023-10-16): *(same notes as previous)*
+- **9.8** (2023-10-31)
+  - Want to win your next match?
+  - Don’t forget to check out the all-new Pre-Match Insights to continue your winning streak (or break a losing streak!).
+  - Looking For v2.0: Looking for a better Looking for? Well, we heard you. Now you can find more teams for your tournament, look for tournaments to participate and much more with Looking for v2.0.
+  - Impact Player: Planning to have an impact player in your next tournament. Well, just make sure you enable it from Tournament Settings and you will be all set!
+  - Start A Match: We have made some tweaks to the Start A Match flow to make it better! Enjoy scoring your upcoming match.
+- **9.8.1** (2023-11-02): *(same notes as previous)*
+- **9.8.2** (2023-11-09)
+  - Ground Profile: Improved ground pages for you to book or make an informed choice.
+  - Sponsors in Live Stream: Now show your sponsors any time during the live stream of your match.
+- **9.8.3** (2023-11-16): *(same notes as previous)*
+- **9.8.4** (2023-11-30)
+  - Safer secure DM: CricHeroes DM is the most effective way to communicate with others on the app. Just don’t share your personal details and verify before transacting. We will keep reminding you.
+  - DM Captain: Send a DM to the captain of the team you want to play against right from the team profile.
+
+## 2024
+
+- **9.9** (2024-01-02)
+  - Innings of 2023: It’s a wrap! How did you do as a cricketer in 2023? Enjoy the brand new Innings of 2023, the most awaited story of the year! Don’t forget to share it with friends.
+  - CricHeroes Awards 2023: It is that time of the year! It’s time to recognise the best talent of the year on CricHeroes. The app is updated to celebrate the CricHeroes Awards 2023.
+  - Ground Stories (BookMyGround): Our partner grounds can now post available slots and status as stories on CricHeroes to get more bookings and keep cricketers informed of the ground conditions.
+- **9.9.1** (2024-01-02)
+  - Innings of 2023: It’s a wrap! How did you do as a cricketer in 2023? Enjoy the brand new Innings of 2023, the most awaited story of the year! Don’t forget to share it with friends.
+  - CricHeroes Awards 2023: It is that time of the year! It’s time to recognize the best talent of the year on CricHeroes. The app is updated to celebrate the CricHeroes Awards 2023.
+  - Ground Stories (BookMyGround): Our partner grounds can now post available slots and status as stories on CricHeroes to get more bookings and keep cricketers informed of the ground conditions.
+- **10.2.1** (2024-05-14)
+  - Easily Add Teams via Link: Say goodbye to the hassle of manually adding teams to your tournaments! Now, effortlessly invite teams by sharing a link directly within the app.
+  - Effortless Bulk Player Addition: Managing teams just got even smoother! With our latest update, adding multiple players to a team is now a breeze, streamlining your workflow like never before.
+  - Bug Fixes & Performance Boosts: We've squashed pesky login bugs and fine-tuned performance to ensure a smoother experience for all our users.
+  - Update now and elevate your tournament management experience with CricHeroes!
+- **10.2.2** (2024-05-15): *(same notes as previous)*
+- **10.2.3** (2024-06-04)
+  - Challenges: Seeking more challenges as a cricketer? Well, check out the brand new Challenges feature of CricHeroes and challenge your friends too.
+  - Add Teams and Players: We have made it easier and faster for the organisers to add Teams to the tournament and Players to the teams. We don’t get tired improving it!
+  - Faster and Better Scoring: Just the way race to perfection never ends, our efforts to improve scoring for you won’t end. Do share your thoughts on some of the new tweaks in scoring.
+- **10.2.4** (2024-06-07): *(same notes as previous)*
+- **10.3** (2024-06-19)
+  - Pro Club: Exclusively for CricHeroes Pro Members
+  - For the first time, CricHeroes brings you Pro Club—a dedicated space for our Pro members. Share your opinions, insights, and achievements about cricket, and ask questions to fellow cricket lovers. Join the club and be part of a vibrant cricket community!
+  - Live Streaming Improvements
+  - We've made significant improvements to our live-streaming feature to enhance your experience. Enjoy smoother, more reliable streams and share your cricket moments with the world like never before.
+  - Don't forget to update your app and join the Pro Club!
+- **10.3.1** (2024-06-20): *(same notes as previous)*
+- **10.3.2** (2024-07-01)
+  - PRO Club: CricHeroes PRO club is quickly becoming the coolest place for cricketers to hang out. Have you joined the club yet?
+  - Challenges: If you like to push yourself to do better every time, Challenges are for you. Join our monthly challenges and invite your friends too!
+  - Themes: We have launched some awesome World Cup themes to make your CricHeroes personalized. A must-try!
+- **10.3.3** (2024-07-17)
+  - Faster Wagon Wheel: It’s now way faster for the Scorers to use the wagon wheel while scoring and easier to turn it off also.
+  - Faster Adding Players: Organisers add captains and captains share team links with players. One of the fastest ways to add teams in tournaments and players to the team.
+  - Pro Club: Upload portrait photos, double tap to like, view your post, and tap the floating button to add a post. Pro Club is getting better and better.
+- **10.3.4** (2024-07-20): *(same notes as previous)*
+- **10.3.5** (2024-07-23): *(same notes as previous)*
+- **10.4** (2024-08-07)
+  - Updated PRO Privileges: Becoming a PRO has its benefits, so go on and check them out to better your game!
+  - The all-new past Match Scorecard: Here's our very own take on recognizing your epic performances in the Past Match Scorecard.
+- **10.4.1** (2024-08-08): *(same notes as previous)*
+- **10.4.2** (2024-08-14): *(same notes as previous)*
+- **10.4.3** (2024-08-23)
+  - CricHeroes Pro with CRED Coins: Always wondered what to do with those thousands of CRED coins? Well, you can become a Pro with that!
+  - *Hurry, the offer is for the first 10k users only.
+- **10.4.4** (2024-08-25)
+  - CricHeroes Pro with CRED Coins: Always wondered what to do with those thousands of CRED coins? Well, you can become a Pro with that!
+  - *Hurry, offer is for the first 10k eligible users only.
+- **10.5** (2024-09-03)
+  - Your search for cricket ends here!: We will be honest. Our search feature wasn’t great. But this new search is something else. Try it out and let us know!
+  - Advertise your new tournament for FREE!: Yes, if you have organized tournaments on CricHeroes before, we will advertise your new tournament to all your old participants.
+  - Insightful Innings: A lot of you praised the new match scorecard design. We have extended it to the new Innings Insights. Check it out!
+- **10.6** (2024-09-17)
+  - App Icons and Control Centre Widgets: Well, iOS 18 is here and so are we! Enjoy custom app icons for dark, light and tinted mode. Also checkout CricHeroes Widgets for Control Center.
+  - Live Activity for Watch OS: “Sir, score kya hua hai?“; “Bro, what’s the score?“; No need to shout this on the ground. Just follow live activity on your Apple Watch.
+  - Everyone, Standby!: Live Activity on the iPhone looks even cooler on the standby mode. Try it today!
+- **10.6.1** (2024-09-18)
+  - App Icons and Control Centre Widgets: Well, iOS 18 is here and so are we! Enjoy custom app icons for dark, light, and tinted modes. Also, check out CricHeroes Widgets for the Control Center.
+  - Live Activity for Watch OS: “Sir, score kya hua hai?“; “Bro, what’s the score?“; No need to shout this on the ground. Just follow live activity on your Apple Watch.
+  - Everyone, Standby!: Live Activity on the iPhone looks even cooler on the standby mode. Try it today!
+- **10.6.2** (2024-09-20): *(same notes as previous)*
+- **10.7** (2024-10-01)
+  - Groundbreaking Update: AI-Powered Highlights: For the first time in cricket history, we’re bringing AI-generated Match Highlights directly to you. No more waiting for manual edits—relive your game’s best moments automatically!
+  - Match Highlights: From incredible wickets to game-changing sixes, every highlight is captured and curated just for you. And that’s not all...
+  - Player Highlights: Your standout performance now gets its spotlight with personalized Player Highlights. Every boundary, every breakthrough moment, all delivered to you right on your scorecard!
+  - Available now for select cities and matches.
+  - More Widgets: Search CricHeroes right from your widget screen and flaunt your stats all the time on your lock screen!
+- **10.7.1** (2024-10-19)
+  - New Sharing & DM Features:  Share your cricket moments seamlessly to external platforms and Pro Club with our new sharing feature, inspired by Instagram. Plus, enjoy an upgraded Direct Messaging experience inside CricHeroes for smoother, more engaging chats!
+- **10.7.2** (2024-10-26)
+  - Celebrate Diwali with our festive new splash screen and enjoy exclusive discounts on merchandise in our special Diwali Sale!  Don’t miss out—light up your collection today!
+  - One Day Plan for Streamers: Stream on your schedule! Now you can purchase our daily plan in advance, perfect for streamers looking to plan ahead and go live without hassle.
+  - Your search for cricket ends here: We will be honest. Our search feature wasn’t great. But this new search is something else. Try it out and let us know!
+- **10.7.3** (2024-10-29): *(same notes as previous)*
+- **10.7.4** (2024-11-15)
+  - Revamped Mini Profile: The Mini Profile has been a user favourite—and we’ve just made it even better! Flip the mini profile to reveal instant insights at a glance, giving you a deeper look into every player’s stats.
+  - Easy Navigation: Swipe left or right to jump directly to the next player’s mini profile!
+- **10.7.5** (2024-11-21)
+  - Official Leaderboards: Introducing leaderboard rankings for scorers, umpires, and commentators! Check out their monthly ranks and find the best officials for your matches.
+  - Looking gets an upgrade!: Finding your cricketing needs just got easier! We’ve enhanced Looking, making it simpler to discover information and connect with users quickly.
+- **10.7.6** (2024-12-10)
+  - Super Sponsor: Take your tournaments to the next level! Highlight your sponsors in style by showcasing their logos prominently on your tournament page. Add a professional touch by linking their profiles to their WhatsApp or website, making it easier for participants and visitors to connect with them. Impress your sponsors and elevate your tournament's appeal!
+- **10.7.7** (2024-12-28)
+  - Innings of 2024 – Your Year in Cricket! Relive your 2024 cricket journey with an epic recap!
+  - Celebrate your runs, wickets, MVP points, and hard-earned badges.
+  - Discover your rankings across cities, countries, and formats.
+  - Dive into insights like your favorite ground, teams played with, and how far you ran between wickets.
+  - Your personalized recap goes live on 1st January 2025. So stay tuned, because Your Cricket Matters
+
+## 2025
+
+- **10.7.8** (2025-01-02)
+  - Innings of 2024 – Your Year in Cricket! Relive your 2024 cricket journey with an epic recap!
+  - Celebrate your runs, wickets, MVP points, and hard-earned badges.
+  - Discover your rankings across cities, countries, and formats.
+  - Dive into insights like your favorite ground, teams played with, and how far you ran between wickets.
+- **10.7.9** (2025-01-03): *(same notes as previous)*
+- **11** (2025-03-06)
+  - Dugout – The Ultimate Live Match Experience! : Live matches will never be the same! Get real-time updates, CricInsights, live chat, and reactions—bringing the energy of your dugout straight to CricHeroes!
+- **11.1** (2025-03-06): *(same notes as previous)*
+- **11.1.1** (2025-03-12)
+  - Team Attendance – No More Hassles! Forget chasing players for attendance. Just schedule your match, and let them mark their availability directly on CricHeroes. Simple. Seamless. Smart.
+- **11.1.2** (2025-03-19)
+  - Ball-by-Ball Updates:  Experience real-time updates for every delivery, wicket, and boundary—all within Dugout! Stay on top of the game like never before.
+  - DugOut UI Enhancements:  We’ve polished the experience with design improvements for a smoother and more intuitive interface.
+- **11.1.3** (2025-03-21): *(same notes as previous)*
+- **11.1.4** (2025-04-01)
+  - AI-Generated Pics & Logos: Create awesome profile pics and team/tournament logos using Apple Intelligence + Image Playground. Fast, fun, and no design skills needed!
+  - More visibility, more value for your sponsors. : Promote your sponsors on the tournament page along with match scorecards.
+  - Dugout Update: We have improved Dugout as per your feedback. Now better than before!
+- **11.1.5** (2025-04-05)
+  - AI-Generated Pics & Logos: Create awesome profile pics and team/tournament logos using Apple Intelligence + Image Playground. Fast, fun, and no design skills needed!
+  - More visibility, more value for your sponsors. : Promote your sponsors on the tournament page along with match scorecards.
+- **11.1.6** (2025-04-11): *(same notes as previous)*
+- **11.1.7** (2025-04-24)
+  - We’ve cleaned bowled a few bugs and fine-tuned our app for a better innings. Update and keep the scoreboard ticking!
+- **11.1.8** (2025-04-29)
+  - Smarter Search: Find nearby matches and tournaments faster than ever — and quickly access your last search results too!
+  - Private Team Attendance: You asked, and we listened! Now, team attendance is private, so opponents can no longer see your squad before the match.
+  - Redesigned Direct Messages: We’ve redesigned DMs for a faster, smoother experience — making internal communication across CricHeroes easier than ever.
+- **11.1.9** (2025-05-01): *(same notes as previous)*
+- **11.2** (2025-05-14)
+  - Bugs were trying to steal a single. We ran them out. You’re all set to bat on!
+- **11.3** (2025-06-06)
+  - Matches of Your Interest: - Follow matches of your friends, opponents, and tournaments right there on the Home screen.
+  - Find Friends: - Teammates, rivals, friends or top players — find and follow them all. Stay in the loop, every match.
+- **11.3.1** (2025-06-06): *(same notes as previous)*
+- **11.3.2** (2025-06-08): *(same notes as previous)*
+- **11.3.3** (2025-06-12)
+  - Capture every moment with CricHeroes Live Stream — now faster, more precise, and beautifully animated with stunning new tickers. Experience live cricket like never before.
+- **11.3.4** (2025-06-26): *(same notes as previous)*
+- **11.3.5** (2025-07-02)
+  - Match Official Badges: Why should players have all the fun? Match Officials can now showcase their achievements too — with official badges!
+  - Tournament Heroes: Organizers often forget to post awards — so we’ll do it for them! CricHeroes now auto-publishes tournament awards for you.
+  - Team Insights: Team Insights with enhanced capabilities — now lighter, faster, and more powerful. Use it to analyse your opponents before the match and plan like a pro!
+- **11.3.6** (2025-07-10)
+  - Request AI Highlights: Missed your match highlights? No worries — you can now request AI-generated highlights if they aren’t already available. Your moments matter!
+- **11.3.7** (2025-07-14): *(same notes as previous)*
+- **11.3.8** (2025-07-18)
+  - Matches of Your Interest: Loving the matches we show you? Now you have more control — easily remove matches you’re not interested in from your list.
+  - Find Cricketers: CricHeroes is all about celebrating cricketers like you. The more cricketers you find and follow, the better your experience gets. Go on — appreciate someone’s journey today!
+- **11.3.9** (2025-07-26): *(same notes as previous)*
+- **11.4** (2025-08-09)
+  - Player Recognition: Your milestones now shine in real-time. Get the spotlight you deserve during and after the match.
+  - Player Badge: We’ve made it easier for you to discover and celebrate player milestones, even if you missed the live match!
+- **11.4.1** (2025-08-11): *(same notes as previous)*
+- **11.4.2** (2025-08-14): *(same notes as previous)*
+- **11.4.3** (2025-08-29): *(same notes as previous)*
+- **11.4.4** (2025-09-05)
+  - Bugs were sledging, but we gave them the perfect reply. The app’s in top form again!
+- **11.5** (2025-09-14)
+  - Cricket meets Apple Intelligence on iOS 26 — smarter, safer, and all on-device. Step into the future of grassroots cricket today!
+  - AI-Powered News Articles: Big innings? Match-winning spell? On supported Apple Intelligence devices, performances now turn into news-style articles—ready to read and share!
+  - AI-Generated Live Commentary: CricHeroes now delivers real-time, AI-generated commentary on Apple Intelligence devices—so you can stay in the moment even when you can’t watch live.
+- **11.5.1** (2025-09-17): *(same notes as previous)*
+- **11.5.2** (2025-09-18)
+  - Introducing Replay: Now every big shot, wicket, or close call can be watched again. Streamers can replay the last ball during mobile streaming.
+  - AI-Powered News Articles: Big innings? Match-winning spell? On supported Apple Intelligence devices, performances now turn into news-style articles—ready to read and share!
+  - AI-Generated Live Commentary: CricHeroes now delivers real-time, AI-generated commentary on Apple Intelligence devices—so you can stay in the moment even when you can’t watch live.
+- **11.6** (2025-10-17)
+  - A new cricket season begins with a fresh look in progress, but the game you love stays the same.
+- **11.6.1** (2025-10-28)
+  - Bugs bowled a googly, but we read it well and sent them out of the park!
+- **11.6.2** (2025-10-30)
+  - Bugs changed their field, but we still found the gap. Smooth sailing continues!
+- **11.6.3** (2025-11-21)
+  - Matches of your interest: Now, along with the players you follow, you can also keep track of matches featuring your contacts, nearby games, popular cricketers, and tournaments in your city. More ways to stay connected with the cricket around you!
+- **11.6.4** (2025-11-24): *(same notes as previous)*
+- **11.6.5** (2025-11-29): *(same notes as previous)*
+- **11.6.6** (2025-12-20)
+  - Personalised Insights: Get insights tailored for you after every match to understand your game better and keep improving — one match at a time.
+- **11.6.7** (2025-12-28)
+  - Stories: For the first time on CricHeroes, share your scores, ranking, badges, milestones, and more with your followers using the all-new Stories. Keep your network updated, match after match.
+  - Buying from our Store is now easier: After every match, see the cricket gear chosen for you; no searching needed.
+  - CricHeroes Stream: Live streaming just got better. We’ve redesigned the streaming experience and added replay for the last delivery, so you never miss a moment.
+
+## 2026
+
+- **11.7** (2026-01-07)
+  - Your Cricket Year Recap 2025 is here!
+  - Relive your cricket journey with a personalised recap of matches, performances, and milestones from the past year.
+  - Every run, every wicket, every memory your 2025 innings is waiting. Open CricHeroes and check it out today.
+  - Stories: For the first time on CricHeroes, share your scores, ranking, badges, milestones, and more with your followers using the all-new Stories. Keep your network updated, match after match.
+  - Buying from our Store is now easier: After every match, see the cricket gear chosen for you; no searching needed.
+  - CricHeroes Stream: Live streaming just got better. We’ve redesigned the streaming experience and added replay for the last delivery, so you never miss a moment.
+- **11.7.1** (2026-01-13)
+  - We’ve tightened our fielding again. No extras, no glitches, just clean play!
+- **11.7.2** (2026-01-14)
+  - New over, same energy. Squashed a few more bugs before they could spin one past us.
+- **11.7.3** (2026-01-30)
+  - No more middle‑order collapses improved stability, refined scoring, cleaner streaming, and smarter post‑match insights.
+- **11.7.4** (2026-02-04)
+  - The match continues, but bugs keep losing wickets. Another smooth update is coming your way.
+- **11.7.5** (2026-02-24)
+  - We’ve tightened our fielding—no glitches sneaking through the gaps!
+- **11.7.6** (2026-03-02)
+  - Women’s Leaderboard: Recognition, now more inclusive. Explore the dedicated Women’s Leaderboard for batting, bowling, and fielding.
+- **26.03.1** (2026-03-11)
+  - Fresh look with liquid glass: Experience a cleaner & modern interface with the new liquid glass theme. The Home screen is now smoother and easier to navigate.
+  - Highlights Pass: Introducing the 10-match Highlights Pass for Player and Match highlights. No more paying for highlights one by one — get access in a simpler, smarter way.
+- **26.3.2** (2026-03-12): *(same notes as previous)*
+- **26.3.3** (2026-03-17)
+  - Older iOS versions threw us a googly in scrolling. We read it well and stabilized the innings.
+  - Fresh look with liquid glass: Experience a cleaner & modern interface with the new liquid glass theme. The Home screen is now smoother and easier to navigate.
+  - Highlights Pass: Introducing the 10-match Highlights Pass for Player and Match highlights. No more paying for highlights one by one — get access in a simpler, smarter way.
+- **26.3.4** (2026-03-26)
+  - Live streaming matches: Discover all live streaming matches in one place. Watch grassroots cricket unfold, live and uninterrupted.
+  - Front-row seat to grassroots cricket—now playing as smooth as the outfield.
+- **26.3.5** (2026-03-27)
+  - Live streaming matches: Discover all live streaming matches in one place. Watch grassroots cricket unfold, live and uninterrupted.
+  - Bugs tried to sneak through the covers, but we caught them out. Update and keep batting strong!
+- **26.4.1** (2026-04-13)
+  - Network Stories: Stories are more exciting now. Post instantly with “+ Story” to your followers and discover stories across CricHeroes.
+- **26.4.2** (2026-04-14): *(same notes as previous)*
+- **26.5.1** (2026-05-06)
+  - Live match insights, now available: Insights now work during live matches as well. Follow the game with a clearer view as it unfolds.
+  - Insights, now easier to find: Past match insights are now available in the scorecard itself. Just open a match and analyse your team’s performance.
+- **26.5.2** (2026-05-08)
+  - This build’s in orange-cap form—solid performance with key crash fixes.
+- **26.5.3** (2026-05-13)
+  - We’ve done a pitch inspection and rolled out a flat track. Time to update and score big!
+- **26.5.4** (2026-05-20)
+  - CricHeroes just got better! Explore the new English Willow Bat series with 4 bats tailored to your playing style, plus smoother performance, bug fixes, and improved match & player insights for a faster, more stable experience.
+- **26.5.5** (2026-05-29)
+  - Fighter of the Match: Great performances deserve recognition — even in defeat. Meet the new Fighter of the Match trophy for standout players from the losing side.
+  - Support, made smoother: Getting help on CricHeroes is now more organised with a structured support experience and faster responses.
+- **26.5.6** (2026-05-30): *(same notes as previous)*
+- **26.6.1** (2026-06-08): *(same notes as previous)*
+- **26.6.2** (2026-06-19)
+  - We’ve done a full pitch inspection—bugs rolled out, smooth surface ahead.
+  - Fighter of the Match: Great performances deserve recognition — even in defeat. Meet the new Fighter of the Match trophy for standout players from the losing side.
+  - Support, made smoother: Getting help on CricHeroes is now more organised with a structured support experience and faster responses.
+- **26.6.3** (2026-06-23)
+  - We fixed the wides and no-balls so your experience stays right on pitch.
+- **26.7.1** (2026-07-02)
+  - Congratulate match heroes: Celebrate great performances by sending your congratulations directly on CricHeroes.
+  - Real-time innings insights: Track every innings with live performance insights for active batters and bowlers.
+- **26.7.2** (2026-07-16)
+  - Follow matches with Siri: Ask Siri to follow any live match on CricHeroes and start following the match on your lock screen instantly — no need to open the app.
+- **26.7.3** (2026-08-01)
+  - We've raised the bat for our first decade. Thanks for being part of every innings—here's to the next one!
+- **26.8.1** (2026-08-06)
+  - We tightened our fielding again—no extras, no glitches, just clean play!
+- **26.8.2** (2026-08-28)
+  - New shareability experience: Add your own cricket photos to trophy cards and create personalised performance posts worth sharing.
+  - Stories from contacts: Discover stories from cricketers in your contacts and stay connected with the players you know.
+  - Smart filters in Current Form: Quickly revisit your 30s, 50s, 100s, top bowling spells and more with new smart filters.
+- **26.9.1** (2026-09-14)
+  - AI insights for every highlight: See what you did well, what you can improve, and get a score for every shot and delivery.
+  - Highlights, reimagined: Watch every moment your way. Loop it, change the speed, or share any delivery as a video or GIF.
+  - CricHeroes + Siri, now smarter: Ask Siri for upcoming match insights, message players, search CricHeroes, and more.
+  - AI commentary, now more alive: Richer, more contextual commentary that understands what’s happening in the match.
+- **26.9.2** (2026-09-14): *(same notes as previous)*
+- **26.9.3** (2026-09-15): *(same notes as previous)*
+- **26.10.1** (2026-10-15)
+  - 10 years of CricHeroes. A whole new innings: We’re celebrating a decade of your cricket with one of our biggest updates yet.
+  - Dark mode is here - Enjoy cricket in a whole new light.
+  - All actions, one tap away - Start matches, create tournaments, go live, and more with the new Action Button.
+  - Powerful filters - Find what matters, faster.
+  - A fresh look for a new decade - A fresh, beautiful CricHeroes experience powered by our very own Pavilion design system.
+  - Your cricket matters.
+- **26.10.2** (2026-10-17): *(same notes as previous)*
+- **26.10.3** (2026-10-23): *(same notes as previous)*
+- **26.11.1** (2026-11-06)
+  - Every milestone, just a tap away: Your 30s, 50s, centuries, 3-wicket and 5-wicket hauls are now easier to explore. Tap the batting or bowling stat to revisit the matches behind your achievements.
+- **26.11.2** (2026-11-28)
+  - The new batter took guard and tapped the pitch twice. At the top of their run-up, the bowler turned. Every milestone starts with a ball like this.
+  - Now you can revisit yours. Tap a batting or bowling stat to find the matches behind your 30s, 50s, centuries, and 3- and 5-wicket hauls.
+- **26.12.1** (2026-12-03)
+  - Bring badges to life in 3D: Your cricket achievements now come to life with 3D badges, making every milestone you unlock even more special.
+  - Match and tournament filter improvements: Frequently used filters are back on the main screen, making it easier to find relevant matches and tournaments without opening the filter menu.
+  - Monthly filter across all Leaderboards: Track your monthly cricket performances and rankings with the new monthly filter across all Leaderboards.
+  - Other ball filter in Team Leaderboard: You can now explore team rankings for matches played with other ball types using the new filter.
